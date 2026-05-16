@@ -1,0 +1,53 @@
+SKY MOBILES — Deployment Guide
+================================
+
+PACKAGE: Use SKY-MOBILES-DEPLOY.zip for hosting (static files only)
+PACKAGE: Use SKY-MOBILES-FULL.zip for local PC (includes start.bat + server)
+
+DEFAULT LOGIN
+  Email:    admin@skymobiles.in
+  Password: sky2026
+  (Change under Settings → Change Password after first login)
+
+────────────────────────────────────────
+OPTION A — Netlify (free, public URL)
+────────────────────────────────────────
+1. Unzip SKY-MOBILES-DEPLOY.zip
+2. Go to https://app.netlify.com → Add new site → Deploy manually
+3. Drag the unzipped folder onto the deploy area
+4. Your site URL will look like: https://random-name.netlify.app
+
+────────────────────────────────────────
+OPTION B — Vercel
+────────────────────────────────────────
+1. Unzip SKY-MOBILES-DEPLOY.zip
+2. https://vercel.com → New Project → upload folder
+
+────────────────────────────────────────
+OPTION C — cPanel / shared hosting
+────────────────────────────────────────
+1. Unzip SKY-MOBILES-DEPLOY.zip
+2. Upload all files to public_html (or a subfolder)
+3. Open https://yourdomain.com/ (or /subfolder/)
+
+────────────────────────────────────────
+OPTION D — Run on your PC (Windows)
+────────────────────────────────────────
+1. Unzip SKY-MOBILES-FULL.zip
+2. Double-click start.bat
+3. Open http://localhost:5173/sky-mobiles/
+
+────────────────────────────────────────
+FILES IN DEPLOY ZIP
+────────────────────────────────────────
+  index.html   — App UI
+  styles.css   — Styles
+  app.js       — All features
+  netlify.toml — Netlify config
+  vercel.json  — Vercel config
+  DEPLOY.txt   — This file
+
+NOTES
+• Data is stored in the visitor’s browser (localStorage).
+• Works offline after first load (except PDF/charts CDN).
+• For HTTPS hosting, always use your host’s HTTPS URL.

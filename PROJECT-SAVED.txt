@@ -1,0 +1,32 @@
+SKY MOBILES — Project saved
+============================
+
+Saved: 2026-05-16
+Version: 1.0 (full dashboard)
+
+LOCATION (main)
+  C:\Users\samee\.cursor\projects\empty-window\sky-mobiles\
+
+BACKUP COPY
+  %USERPROFILE%\Documents\SKY-MOBILES\
+
+HOW TO RUN
+  1. Double-click start.bat
+  2. Open http://localhost:5173/sky-mobiles/
+  3. Login: admin@skymobiles.in / sky2026
+
+FILES
+  index.html   — UI
+  styles.css   — Theme
+  app.js       — Logic (sales, expenses, charts, PDF, password)
+  serve.js     — Local server
+  start.bat    — Launcher
+  package.json — Optional npm/Vite
+  vite.config.js
+  .gitignore
+
+CHANGE PASSWORD
+  Settings → Change Password (stored in browser localStorage)
+
+UNIQUE URL
+  http://localhost:5173/sky-mobiles/
